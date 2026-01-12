@@ -1,0 +1,61 @@
+# Node modules
+/node_modules/
+
+# Next.js build output
+/.next/
+/out/
+
+# Local env files (keep .env.example if present)
+.env
+.env.*.local
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Testing
+/coverage/
+.nyc_output/
+
+# Build directories
+/dist/
+/build/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc caches
+.cache/
+.parcel-cache/
+
+# Yarn PnP
+.pnp.*
+
+# Storybook
+storybook-static/
+
+# Packaged files
+*.tgz
+
+# Note: Do NOT ignore generated Next.js type file `next-env.d.ts` if present — it is recommended to commit it
